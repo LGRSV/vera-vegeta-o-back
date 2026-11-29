@@ -1,4 +1,14 @@
-{"gerado":"2026-11-29T00:09Z","janela_h":84,"ramo":"focos","fontes":{"inpe":{"ultimo_arquivo":"2026-11-29T00:00Z","arquivos":433,"ultimo_foco":"2026-11-28T23:40Z"},"firms":{"modo":"csv","atualizado":"2026-11-28T23:46Z","arquivos":["J1_VIIRS_C2_South_America_7d.csv","J2_VIIRS_C2_South_America_7d.csv","MODIS_C6_1_South_America_7d.csv"],"ultimo_foco":"2026-11-28T21:27Z"}},"faixas":{"sob":"Sob a rede: o pixel do satélite cobre a rede (até 200 m no VIIRS, 500 m no MODIS, 1 km no GOES)","1km":"Até 1 km da rede","5km":"De 1 a 5 km da rede"},"sensores":{"AQUA":"MODIS, pixel de 1 km","GOES-19":"geoestacionário, pixel de 2 a 4 km","METOP-B":"AVHRR, pixel de 1,1 km","METOP-C":"AVHRR, pixel de 1,1 km","NOAA-20":"VIIRS, pixel de 375 m","NOAA-21":"VIIRS, pixel de 375 m","TERRA":"MODIS, pixel de 1 km"},"contagem":{"to":1994,"sob":491,"1km":626,"5km":874},"focos":[
+{"gerado":"2026-11-29T01:00Z","janela_h":84,"ramo":"focos","fontes":{"inpe":{"ultimo_arquivo":"2026-11-29T01:00Z","arquivos":439,"ultimo_foco":"2026-11-29T00:40Z"},"firms":{"modo":"csv","atualizado":"2026-11-29T00:46Z","arquivos":["J1_VIIRS_C2_South_America_7d.csv","J2_VIIRS_C2_South_America_7d.csv","MODIS_C6_1_South_America_7d.csv"],"ultimo_foco":"2026-11-28T23:24Z"}},"faixas":{"sob":"Sob a rede: o pixel do satélite cobre a rede (até 200 m no VIIRS, 500 m no MODIS, 1 km no GOES)","1km":"Até 1 km da rede","5km":"De 1 a 5 km da rede"},"sensores":{"AQUA":"MODIS, pixel de 1 km","GOES-19":"geoestacionário, pixel de 2 a 4 km","METOP-B":"AVHRR, pixel de 1,1 km","METOP-C":"AVHRR, pixel de 1,1 km","NOAA-20":"VIIRS, pixel de 375 m","NOAA-21":"VIIRS, pixel de 375 m","TERRA":"MODIS, pixel de 1 km"},"contagem":{"to":2004,"sob":493,"1km":628,"5km":880},"focos":[
+[-10.57094,-46.24102,"2026-11-28T23:20Z","TERRA","IF",2825,"LD03046026","T3-AZH","5km",16.1,"1712702"],
+[-11.61304,-48.52587,"2026-11-28T23:20Z","TERRA","IF",969,"LD01066094","T3-AIB","1km",40.0,"1716604"],
+[-11.61624,-48.55344,"2026-11-28T23:20Z","TERRA","IF",396,"LD01066094","T3-ANL","sob",21.3,"1716604"],
+[-11.61648,-48.54689,"2026-11-28T23:20Z","TERRA","IF",465,"LD01066094","T3-AMY","sob",36.3,"1716604"],
+[-11.83935,-47.52023,"2026-11-28T23:20Z","TERRA","IF",1739,"LD05002091","T3-DT","5km",39.0,"1714203"],
+[-11.84587,-47.52589,"2026-11-28T23:20Z","TERRA","IF",2176,"LD05002091","T3-DO","5km",54.0,"1700400"],
+[-11.85305,-47.51889,"2026-11-28T23:20Z","TERRA","IF",1375,"LD05002091","T3-DO","5km",25.8,"1700400"],
+[-12.30147,-46.75035,"2026-11-28T23:20Z","TERRA","IF",1377,"LD05028074","T3-XN","5km",14.6,"1720903"],
+[-12.30261,-46.76462,"2026-11-28T23:20Z","TERRA","IF",585,"LD05028074","T3-XN","1km",18.5,"1720903"],
+[-12.57528,-47.78438,"2026-11-28T23:20Z","TERRA","IF",1348,"LD03010021","T3-IF","5km",12.7,"1716208"],
 [-11.6118,-48.5301,"2026-11-28T23:10Z","GOES-19","I",644,"LD01066094","T3-AMI","sob",null,"1716604"],
 [-11.6118,-48.5301,"2026-11-28T23:00Z","GOES-19","I",644,"LD01066094","T3-AMI","sob",null,"1716604"],
 [-11.6118,-48.5301,"2026-11-28T22:50Z","GOES-19","I",644,"LD01066094","T3-AMI","sob",null,"1716604"],
