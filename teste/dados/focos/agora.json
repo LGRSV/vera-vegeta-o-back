@@ -1,4 +1,11 @@
-{"gerado":"2026-12-20T17:08Z","janela_h":84,"ramo":"focos","fontes":{"inpe":{"ultimo_arquivo":"2026-12-20T17:00Z","arquivos":504,"ultimo_foco":"2026-12-20T16:40Z"},"firms":{"modo":"csv","atualizado":"2026-12-20T16:46Z","arquivos":["J1_VIIRS_C2_South_America_7d.csv","J2_VIIRS_C2_South_America_7d.csv","MODIS_C6_1_South_America_7d.csv"],"ultimo_foco":"2026-12-20T08:20Z"}},"faixas":{"sob":"Sob a rede: o pixel do satélite cobre a rede (até 200 m no VIIRS, 500 m no MODIS, 1 km no GOES)","1km":"Até 1 km da rede","5km":"De 1 a 5 km da rede"},"sensores":{"AQUA":"MODIS, pixel de 1 km","METOP-B":"AVHRR, pixel de 1,1 km","METOP-C":"AVHRR, pixel de 1,1 km","NOAA-20":"VIIRS, pixel de 375 m","NOAA-21":"VIIRS, pixel de 375 m"},"contagem":{"to":91,"sob":18,"1km":40,"5km":34},"focos":[
+{"gerado":"2026-12-20T18:20Z","janela_h":84,"ramo":"focos","fontes":{"inpe":{"ultimo_arquivo":"2026-12-20T18:20Z","arquivos":505,"ultimo_foco":"2026-12-20T18:00Z"},"firms":{"modo":"csv","atualizado":"2026-12-20T17:46Z","arquivos":["J1_VIIRS_C2_South_America_7d.csv","J2_VIIRS_C2_South_America_7d.csv","MODIS_C6_1_South_America_7d.csv"],"ultimo_foco":"2026-12-20T08:20Z"}},"faixas":{"sob":"Sob a rede: o pixel do satélite cobre a rede (até 200 m no VIIRS, 500 m no MODIS, 1 km no GOES)","1km":"Até 1 km da rede","5km":"De 1 a 5 km da rede"},"sensores":{"AQUA":"MODIS, pixel de 1 km","METOP-B":"AVHRR, pixel de 1,1 km","METOP-C":"AVHRR, pixel de 1,1 km","NOAA-20":"VIIRS, pixel de 375 m","NOAA-21":"VIIRS, pixel de 375 m"},"contagem":{"to":100,"sob":19,"1km":39,"5km":38},"focos":[
+[-9.45084,-48.97285,"2026-12-20T16:11Z","NOAA-21","I",32,"LD02050008","T3-TJ","sob",null,"1707207"],
+[-9.74135,-48.93413,"2026-12-20T16:11Z","NOAA-21","I",386,"LD04062013","T3-ACL","1km",null,"1707108"],
+[-9.78518,-49.43962,"2026-12-20T16:11Z","NOAA-21","I",374,"LD04062013","T3-AKB","1km",null,"1707108"],
+[-12.78265,-47.40659,"2026-12-20T16:11Z","NOAA-21","I",4655,"LD02110005","T3-AHI","5km",null,"1716208"],
+[-12.78333,-47.41194,"2026-12-20T16:11Z","NOAA-21","I",4913,"LD02110005","T3-AHI","5km",null,"1716208"],
+[-13.15438,-48.0959,"2026-12-20T16:11Z","NOAA-21","I",2036,"AL01061029","T3-MH","5km",null,"1716208"],
+[-13.15475,-48.09898,"2026-12-20T16:11Z","NOAA-21","I",1868,"AL01061029","T3-MH","5km",null,"1716208"],
 [-12.71852,-46.59906,"2026-12-20T04:36Z","NOAA-20","I",1089,"AL01023050","T3-FR","5km",null,"1712157"],
 [-12.72186,-46.59958,"2026-12-20T04:36Z","NOAA-20","I",1138,"AL01023050","T3-FN","5km",null,"1702406"],
 [-5.84693,-48.11709,"2026-12-20T04:33Z","NOAA-20","I",478,"AL03109039","T3-EY","1km",null,"1702208"],
@@ -87,8 +94,5 @@
 [-10.52321,-49.89944,"2026-12-17T16:26Z","NOAA-20","IF",2121,"LD02047073","T3-QP","5km",13.3,"1717503"],
 [-10.52321,-49.90223,"2026-12-17T16:26Z","NOAA-20","IF",2284,"LD02047073","T3-QP","5km",14.3,"1717503"],
 [-10.5236,-49.90235,"2026-12-17T16:26Z","NOAA-20","IF",2255,"LD02047073","T3-QP","5km",13.3,"1717503"],
-[-12.40139,-48.66388,"2026-12-17T16:26Z","NOAA-20","IF",1679,"LD02003036","T3-ER","5km",7.9,"1716604"],
-[-5.68734,-48.12514,"2026-12-17T05:29Z","NOAA-20","IF",281,"LD02109039","T1","1km",2.5,"1702208"],
-[-8.54763,-48.04334,"2026-12-17T05:29Z","NOAA-20","IF",371,"LD03038009","T3-WH","1km",1.5,"1710904"],
-[-8.5544,-48.0443,"2026-12-17T05:29Z","NOAA-20","IF",951,"LD03038009","T3-WH","1km",1.4,"1710904"]
+[-12.40139,-48.66388,"2026-12-17T16:26Z","NOAA-20","IF",1679,"LD02003036","T3-ER","5km",7.9,"1716604"]
 ]}
